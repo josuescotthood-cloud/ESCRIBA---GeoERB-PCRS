@@ -1,0 +1,26 @@
+{
+  "name": "ESCRIBA - GeoERB PCRS - Mapeamento de ERBs, Setores de Azimute, Alvos e Pontos de Interesse",
+  "short_name": "ESCRIBA GeoERB",
+  "description": "Sistema de geoprocessamento da Polícia Civil RS para extratos telefônicos (Vivo, TIM, Claro e Oi), setores de azimute, múltiplos alvos, direção de deslocamento e pontos de interesse.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
