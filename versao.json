@@ -1,0 +1,13 @@
+{
+  "versao": "1.0.1",
+  "html": "index.html",
+  "arquivos": [
+    "index.html",
+    "manifest.json",
+    "sw.js",
+    "versao.json",
+    "icon-192.png",
+    "icon-512.png"
+  ],
+  "notas": "Integracao automatica com ESCRIBA HUB (portas 8080-8095), selo HUB e exibicao da unidade."
+}
